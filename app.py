@@ -87,7 +87,7 @@ Use the sidebar on the left to navigate between pages:
 - **Recommendations** for personalized health insights
 """)
 
-st.info("👉 Go to the **Login** page to start using the app.")
+st.info("Go to the **Login** page to start using the app.")
 
 if st.button("Login"): 
     login_dialog()
